@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Girlfriend's Day, Aqsa</title>
+  <meta name="description" content="A celebration for the most wonderful girlfriend.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Canvas: Soft Falling Petals & Subtle Stars -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Vine Artwork Layer -->
+  <div class="vine-layer">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="stem" x1="0" y1="1" x2="0" y2="0">
+          <stop offset="0%" stop-color="#1B3A2A" stop-opacity="0.9"/>
+          <stop offset="100%" stop-color="#2D6A4F" stop-opacity="0.7"/>
+        </linearGradient>
+        <linearGradient id="leafG" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#3A7D53"/>
+          <stop offset="100%" stop-color="#1B3A2A"/>
+        </linearGradient>
+        <radialGradient id="roseCenter" cx="45%" cy="40%">
+          <stop offset="0%" stop-color="#D4768B"/>
+          <stop offset="100%" stop-color="#8B2252"/>
+        </radialGradient>
+        <radialGradient id="roseOuter" cx="50%" cy="50%">
+          <stop offset="0%" stop-color="#B03060"/>
+          <stop offset="60%" stop-color="#8B2252"/>
+          <stop offset="100%" stop-color="#5C1135"/>
+        </radialGradient>
+        <radialGradient id="roseBud" cx="50%" cy="35%">
+          <stop offset="0%" stop-color="#C75B7A"/>
+          <stop offset="100%" stop-color="#7A1B41"/>
+        </radialGradient>
+
+        <!-- Detailed Realistic Cartoon Rose -->
+        <symbol id="rose" viewBox="-50 -55 100 100">
+          <!-- Sepals -->
+          <path d="M -8 20 C -20 10 -25 30 -10 35 Z" fill="url(#leafG)" opacity="0.8"/>
+          <path d="M 8 20 C 20 10 25 30 10 35 Z" fill="url(#leafG)" opacity="0.8"/>
+          <!-- Outer petals -->
+          <path d="M 0 -40 C 30 -42 48 -15 40 10 C 35 30 10 42 0 38 C -10 42 -35 30 -40 10 C -48 -15 -30 -42 0 -40Z" fill="url(#roseOuter)"/>
+          <!-- Mid petals -->
+          <path d="M -28 -8 C -32 -28 5 -34 28 -22 C 42 -6 30 22 8 28 C -22 30 -36 8 -28 -8Z" fill="#9E3A5A" opacity="0.95"/>
+          <!-- Inner cup -->
+          <path d="M -18 -18 C -2 -30 22 -20 20 0 C 18 18 -12 22 -22 2 C -26 -10 -20 -16 -18 -18Z" fill="url(#roseCenter)"/>
+          <!-- Inner spiral -->
+          <path d="M -10 -6 C -4 -16 12 -10 10 0 C 8 10 -8 12 -10 -2Z" fill="#E8A0B0" opacity="0.85"/>
+          <path d="M -4 -4 C 0 -9 6 -5 5 0 C 4 5 -3 6 -4 -1Z" fill="#F0D0D8" opacity="0.7"/>
+        </symbol>
+
+        <!-- Rosebud -->
+        <symbol id="bud" viewBox="-20 -25 40 55">
+          <path d="M -6 18 L 0 28 L 6 18Z" fill="url(#leafG)" opacity="0.8"/>
+          <path d="M 0 -18 C 14 -18 18 5 10 20 C 0 26 -10 20 -14 5 C -18 -12 0 -18 0 -18Z" fill="url(#roseBud)"/>
+          <path d="M -5 -8 C 4 -14 10 -4 4 12 C -4 15 -10 4 -5 -8Z" fill="#D4768B" opacity="0.6"/>
+        </symbol>
+
+        <!-- Leaf -->
+        <symbol id="leaf" viewBox="-30 -20 60 40">
+          <path d="M 0 0 C 10 -18 30 -12 28 0 C 30 12 10 18 0 0Z" fill="url(#leafG)" stroke="#1B3A2A" stroke-width="1"/>
+          <line x1="0" y1="0" x2="22" y2="0" stroke="#2D5740" stroke-width="1" opacity="0.6"/>
+          <line x1="8" y1="0" x2="14" y2="-6" stroke="#2D5740" stroke-width="0.8" opacity="0.4"/>
+          <line x1="14" y1="0" x2="20" y2="5" stroke="#2D5740" stroke-width="0.8" opacity="0.4"/>
+        </symbol>
+      </defs>
+
+      <!-- ============ LEFT VINE ============ -->
+      <path d="M 60 900 C 120 720 50 580 80 420 C 100 310 60 200 100 80 C 110 40 90 10 95 0"
+            fill="none" stroke="url(#stem)" stroke-width="10" stroke-linecap="round"/>
+      <!-- Thin highlight -->
+      <path d="M 60 900 C 120 720 50 580 80 420 C 100 310 60 200 100 80 C 110 40 90 10 95 0"
+            fill="none" stroke="#3A7D53" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+
+      <!-- Left side branches -->
+      <path d="M 90 680 C 140 660 170 670 200 660" fill="none" stroke="url(#stem)" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 80 480 C 130 460 160 470 190 460" fill="none" stroke="url(#stem)" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 85 290 C 135 270 165 280 195 270" fill="none" stroke="url(#stem)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 95 140 C 140 120 165 125 190 115" fill="none" stroke="url(#stem)" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- Left roses -->
+      <use href="#rose" x="165" y="625" width="80" height="80"/>
+      <use href="#rose" x="155" y="425" width="90" height="90"/>
+      <use href="#bud" x="140" y="330" width="40" height="55"/>
+      <use href="#rose" x="160" y="235" width="70" height="70"/>
+      <use href="#bud" x="155" y="85" width="35" height="50"/>
+
+      <!-- Left leaves -->
+      <use href="#leaf" x="55" y="590" width="55" height="35"/>
+      <use href="#leaf" x="50" y="380" width="50" height="32" transform="scale(-1,1) translate(-160, 0)"/>
+      <use href="#leaf" x="55" y="210" width="48" height="30"/>
+      <use href="#leaf" x="60" y="100" width="45" height="28" transform="scale(-1,1) translate(-180, 0)"/>
+
+      <!-- ============ RIGHT VINE ============ -->
+      <path d="M 1380 900 C 1320 720 1390 580 1360 420 C 1340 310 1380 200 1340 80 C 1330 40 1350 10 1345 0"
+            fill="none" stroke="url(#stem)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M 1380 900 C 1320 720 1390 580 1360 420 C 1340 310 1380 200 1340 80 C 1330 40 1350 10 1345 0"
+            fill="none" stroke="#3A7D53" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+
+      <!-- Right side branches -->
+      <path d="M 1350 680 C 1300 660 1270 670 1240 660" fill="none" stroke="url(#stem)" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 1360 480 C 1310 460 1280 470 1250 460" fill="none" stroke="url(#stem)" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 1355 290 C 1305 270 1275 280 1245 270" fill="none" stroke="url(#stem)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 1345 140 C 1300 120 1275 125 1250 115" fill="none" stroke="url(#stem)" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- Right roses -->
+      <use href="#rose" x="1195" y="625" width="85" height="85"/>
+      <use href="#rose" x="1200" y="425" width="95" height="95"/>
+      <use href="#bud" x="1255" y="330" width="40" height="55"/>
+      <use href="#rose" x="1210" y="235" width="72" height="72"/>
+      <use href="#bud" x="1220" y="85" width="35" height="50"/>
+
+      <!-- Right leaves -->
+      <use href="#leaf" x="1325" y="590" width="55" height="35" transform="scale(-1,1) translate(-2710, 0)"/>
+      <use href="#leaf" x="1335" y="380" width="50" height="32"/>
+      <use href="#leaf" x="1330" y="210" width="48" height="30" transform="scale(-1,1) translate(-2710, 0)"/>
+    </svg>
+  </div>
+
+  <!-- Center Typography -->
+  <div class="stage">
+    <div class="center-content">
+      <p class="label-top">Celebrating You</p>
+      <div class="gold-rule"></div>
+      <h1 class="main-heading">Happy Girlfriend's Day,<br><em>Aqsa</em></h1>
+      <h2 class="sub-heading">So proud to have you as my girl.</h2>
+      <div class="gold-rule-bottom"></div>
+      <p class="message-body">
+        Every moment with you feels like the rarest kind of magic.
+        You are the most beautiful thing that ever happened to my world,
+        and I wouldn't trade a single second of us for anything.
+      </p>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       PHOTO FRAME WITH SUNFLOWER DECORATIONS
+       ======================================================================= -->
+  <section class="photo-section">
+    <div class="photo-frame-wrapper reveal">
+
+      <!-- SVG Sunflower Top-Left -->
+      <svg class="sunflower sf-top-left" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(50,50)">
+          <circle cx="0" cy="0" r="14" fill="#5C3A1E"/>
+          <circle cx="0" cy="0" r="10" fill="#3E2712"/>
+          <!-- Petals -->
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(0)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#E8B810" transform="rotate(30)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(60)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#E8B810" transform="rotate(90)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(120)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#E8B810" transform="rotate(150)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(180)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#E8B810" transform="rotate(210)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(240)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#E8B810" transform="rotate(270)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(300)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#E8B810" transform="rotate(330)"/>
+          <!-- Inner ring -->
+          <circle cx="0" cy="0" r="14" fill="#5C3A1E"/>
+          <circle cx="0" cy="0" r="9" fill="#3E2712"/>
+          <circle cx="-3" cy="-3" r="2" fill="#6B4226" opacity="0.6"/>
+          <circle cx="3" cy="2" r="1.5" fill="#6B4226" opacity="0.5"/>
+        </g>
+      </svg>
+
+      <!-- SVG Sunflower Top-Right -->
+      <svg class="sunflower sf-top-right" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(50,50)">
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#F4C430" transform="rotate(0)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#DAA520" transform="rotate(30)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#F4C430" transform="rotate(60)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#DAA520" transform="rotate(90)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#F4C430" transform="rotate(120)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#DAA520" transform="rotate(150)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#F4C430" transform="rotate(180)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#DAA520" transform="rotate(210)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#F4C430" transform="rotate(240)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#DAA520" transform="rotate(270)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#F4C430" transform="rotate(300)"/>
+          <ellipse cx="0" cy="-26" rx="7" ry="14" fill="#DAA520" transform="rotate(330)"/>
+          <circle cx="0" cy="0" r="12" fill="#5C3A1E"/>
+          <circle cx="0" cy="0" r="8" fill="#3E2712"/>
+        </g>
+      </svg>
+
+      <!-- SVG Sunflower Bottom-Left -->
+      <svg class="sunflower sf-bottom-left" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(50,50)">
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#E8B810" transform="rotate(0)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#F4C430" transform="rotate(30)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#E8B810" transform="rotate(60)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#F4C430" transform="rotate(90)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#E8B810" transform="rotate(120)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#F4C430" transform="rotate(150)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#E8B810" transform="rotate(180)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#F4C430" transform="rotate(210)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#E8B810" transform="rotate(240)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#F4C430" transform="rotate(270)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#E8B810" transform="rotate(300)"/>
+          <ellipse cx="0" cy="-24" rx="6" ry="13" fill="#F4C430" transform="rotate(330)"/>
+          <circle cx="0" cy="0" r="11" fill="#5C3A1E"/>
+          <circle cx="0" cy="0" r="7" fill="#3E2712"/>
+        </g>
+      </svg>
+
+      <!-- SVG Sunflower Bottom-Right -->
+      <svg class="sunflower sf-bottom-right" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(50,50)">
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#DAA520" transform="rotate(0)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(30)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#DAA520" transform="rotate(60)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(90)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#DAA520" transform="rotate(120)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(150)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#DAA520" transform="rotate(180)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(210)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#DAA520" transform="rotate(240)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(270)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#DAA520" transform="rotate(300)"/>
+          <ellipse cx="0" cy="-28" rx="8" ry="16" fill="#F4C430" transform="rotate(330)"/>
+          <circle cx="0" cy="0" r="14" fill="#5C3A1E"/>
+          <circle cx="0" cy="0" r="9" fill="#3E2712"/>
+        </g>
+      </svg>
+
+      <!-- Photo Frame -->
+      <div class="photo-frame">
+        <img src="WhatsApp%20Image%202026-07-26%20at%2017.02.03.jpeg" alt="Us" class="photo-img"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       THE LETTER
+       ======================================================================= -->
+  <section class="letter-section">
+    <div class="letter-container">
+
+      <div class="letter-ornament reveal">
+        <span class="ornament-line"></span>
+        <span class="ornament-diamond"></span>
+      </div>
+
+      <p class="letter-salutation reveal">Aqsa,</p>
+
+      <p class="letter-paragraph reveal">
+        You make the ordinary feel sacred. The way you exist in this world —
+        your warmth, your strength, the quiet way you hold everything together —
+        it is the most beautiful thing I have ever been close to.
+        I am endlessly proud of you, and endlessly grateful that you chose me.
+      </p>
+
+      <div class="letter-pull-quote reveal">
+        "I loved you before I had the language for it.
+        I will love you long after language fails."
+      </div>
+
+      <div class="letter-pull-quote reveal">
+        "You did not complete me. You reminded me
+        that I was never incomplete — I was simply waiting
+        for someone worth becoming whole beside."
+      </div>
+
+      <div class="letter-closing reveal">
+        <p class="closing-line">Yours, always,</p>
+        <p class="closing-name">Adi</p>
+      </div>
+
+      <div class="letter-end-ornament reveal">
+        <span class="ornament-line"></span>
+        <span class="ornament-diamond"></span>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
